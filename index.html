@@ -1,10 +1,94 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First AWS Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monika | AWS Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            color: #94a3b8;
+        }
+
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .card {
+            background: #1e293b;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 12px;
+            width: 300px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #1e293b;
+            padding: 15px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Hello from EC2 🚀</h1>
-    <p>This is my deployed webpage.</p>
+
+<header>
+    <h1>Monika Palivela</h1>
+    <p>AWS EC2 | Web Deployment Project 🚀</p>
+</header>
+
+<section>
+    <h2>About This Project</h2>
+    <p>This website is deployed on an AWS EC2 instance using Apache Web Server.</p>
+
+    <div class="card">
+        <h3>Technologies Used</h3>
+        <p>HTML, AWS EC2, Apache, GitHub</p>
+    </div>
+
+    <div class="card">
+        <h3>Deployment</h3>
+        <p>Hosted on Ubuntu EC2 with public IP access.</p>
+    </div>
+
+    <a class="btn" href="#">View GitHub</a>
+</section>
+
+<footer>
+    <p>© 2026 Monika | Cloud Computing Project</p>
+</footer>
+
 </body>
 </html>
